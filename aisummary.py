@@ -34,7 +34,7 @@ if not os.path.isfile(path):
 pdffile = open(path,"rb")
 pdf_reader = PyPDF2.PdfReader(pdffile)
 
-key = "78bf51cd056c3df8b40807f39cd55b81"
+key = ""
 sdk = Bytez(key)
 model = sdk.model("Qwen/Qwen3-4B-Instruct-2507")
 
