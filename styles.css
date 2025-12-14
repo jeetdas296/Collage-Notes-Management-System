@@ -1,0 +1,171 @@
+*{
+    scroll-behavior: smooth;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: rgba(20, 20, 30, 0.85);
+    padding: 1rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #e0e0e0;
+    margin-left: 2rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+main {
+    flex-grow: 1;
+    padding: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+footer {
+    background-color: rgba(20, 20, 30, 0.7);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+.loader{
+    background: #000 no-repeat, center fixed, url("https://cdn.svgator.com/images/2023/06/spiral-css-preloader.gif");
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    z-index: 1000;
+}
+/* Buttons */
+.btn {
+    background: #2575fc;
+    color: white;
+    padding: 0.6rem 1.3rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #6a11cb;
+}
+
+/* Form styling */
+.form-container {
+    max-width: 400px;
+    margin: 2rem auto;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+    color: #fff;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-container input, .form-container select, .form-container textarea {
+    width: 100%;
+    padding: 0.7rem;
+    margin-bottom: 1.2rem;
+    border-radius: 6px;
+    border: none;
+}
+
+.form-container input[type="submit"] {
+    background: #2575fc;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form-container input[type="submit"]:hover {
+    background: #6a11cb;
+}
+/* HTML: <div class="loader"></div> */
+#loader-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.loader-box {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #e0e0e0;
+    border-top: 6px solid #2c7be5;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 15px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 1rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav a {
+        margin-left: 0;
+        margin-right: 1rem;
+        display: inline-block;
+        margin-top: 0.5rem;
+    }
+
+    main {
+        padding: 1rem;
+        border-radius: 0;
+        box-shadow: none;
+        max-width: 100%;
+    }
+}
